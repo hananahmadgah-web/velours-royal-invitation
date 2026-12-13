@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f1e8">
+<title>VELours | براءة وعبد الحميد</title>
+<style>
+:root{--ivory:#f7f3eb;--paper:#fffdf8;--gold:#b79a65;--gold2:#d7c49c;--ink:#4e4639;--muted:#8b806e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font-family:"Palatino Linotype",Georgia,serif}
+body:before{content:"";position:fixed;inset:12px;border:1px solid #cdbb98;pointer-events:none;z-index:5}
+section{padding:90px 22px;min-height:70vh;display:grid;place-items:center;text-align:center;position:relative}
+.inner{width:min(760px,100%);margin:auto}.eyebrow{letter-spacing:.24em;color:var(--gold);font-size:.76rem;text-transform:uppercase}
+h1,h2{font-weight:400;margin:14px 0;color:#66543b}h1{font-size:clamp(2.5rem,9vw,5.6rem)}h2{font-size:clamp(1.8rem,6vw,3rem)}
+p{line-height:2;font-size:1.08rem}.arabic{font-family:Georgia,serif;line-height:2.2}
+.rule{width:90px;height:1px;background:var(--gold2);margin:25px auto}
+.btn{border:1px solid var(--gold);background:transparent;color:var(--ink);padding:13px 25px;cursor:pointer;letter-spacing:.08em;text-decoration:none;display:inline-block;margin:8px;transition:.3s}
+.btn:hover{background:#eee5d4}.panel{background:var(--paper);border:1px solid #e6dcc9;padding:clamp(24px,5vw,52px);box-shadow:0 12px 40px #6f5c3810}
+.hero{min-height:100vh;background:radial-gradient(ellipse at center,#fffdf8 0,#f7f3eb 68%)}.crest{font-size:2rem;color:var(--gold)}.names{font-size:clamp(2.7rem,9vw,5rem);line-height:1.4}
+.door{border:1px solid var(--gold2);padding:34px 20px;position:relative}.door:before,.door:after{content:"";position:absolute;top:10px;bottom:10px;width:1px;background:#d9c9aa}.door:before{right:12px}.door:after{left:12px}
+.hidden{display:none!important}.dategrid{display:grid;grid-template-columns:repeat(7,1fr);gap:7px;max-width:390px;margin:25px auto}.dategrid span{padding:10px 0}.day{color:var(--muted)}.marked{position:relative;color:#fff;z-index:0}.marked:before{content:"";position:absolute;inset:1px 5px;background:var(--gold);border-radius:50%;z-index:-1;animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 7px #b79a6522,0 0 20px #b79a6577}}
+.timeline{max-width:550px;margin:35px auto;text-align:right;border-right:1px solid var(--gold2);padding-right:25px;position:relative}
+.event{padding:12px 0 24px;position:relative}.event:before{content:"";position:absolute;right:-32px;top:20px;width:12px;height:12px;background:var(--paper);border:2px solid var(--gold);border-radius:50%}
+.pearl{position:absolute;right:-37px;top:0;width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 30% 25%,white,#e8d9ba 65%,#b79a65);box-shadow:0 0 16px #c9b17a;transition:top .15s}
+.note{margin:14px auto;max-width:550px;border:1px solid #e6dcc9;padding:20px;background:#fffdf8}
+.count{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:25px 0}.count div{min-width:76px;padding:13px;border:1px solid var(--gold2);background:#fffdf8}.count b{display:block;font-size:1.8rem;color:var(--gold)}
+input,textarea,select{width:100%;padding:12px;border:1px solid #d9cdb8;background:#fffdf8;font:inherit;color:var(--ink);margin:7px 0}
+form{max-width:470px;margin:20px auto;text-align:right}label{display:block;margin-top:8px}
+footer{padding:70px 20px;text-align:center;background:#f1eadc}.endphoto{width:min(340px,80vw);aspect-ratio:4/5;margin:20px auto;border:1px dashed var(--gold);display:grid;place-items:center;color:var(--muted);background:#fffdf8}
+.small{font-size:.9rem;color:var(--muted)}#musicStatus{font-size:.9rem;color:var(--muted)}
+@media(max-width:520px){section{padding:70px 24px}.dategrid{gap:2px}.dategrid span{padding:8px 0;font-size:.9rem}}
+</style>
+</head>
+<body>
+<section class="hero" id="top"><div class="inner">
+<div class="door panel">
+<div class="crest">♕</div><div class="eyebrow">VELours · Royal Wedding Invitation</div>
+<p class="arabic">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيم</p>
+<p class="arabic">﴿وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنْفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً﴾</p>
+<div class="rule"></div><div class="eyebrow">دعوة زفاف</div>
+<div class="names">براءة <span style="color:var(--gold)"> &amp; </span> عبد الحميد</div>
+<p>بكل الحب، ندعوكم لمشاركتنا فرحة العمر</p>
+<button class="btn" id="openInvite">افتحوا دعوتنا</button>
+</div></div></section>
+<main id="invite" class="hidden">
+<section><div class="inner panel"><div class="eyebrow">Save the date</div><h2>احفظوا التاريخ ليومنا المنتظر</h2><div class="rule"></div>
+<div class="eyebrow">يناير · 2027</div><div class="dategrid" id="calendar"></div><p>الجمعة؟ لا — 8 يناير 2027</p></div></section>
+<section><div class="inner panel"><div class="eyebrow">The venue</div><h2>مكان اللقاء</h2><p>صالة تشيلو بلاس<br>عسالي، مقابل كازية جعيبر</p>
+<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Cello+Palace+Asali">افتحوا الاتجاهات</a>
+<p class="small">يرجى التأكد من الموقع عبر رابط الاتجاهات قبل الانطلاق.</p></div></section>
+<section><div class="inner panel"><div class="eyebrow">The celebration</div><h2>برنامج الحفل</h2><p class="small">تُضاف مواعيد الفقرات كما وردت في جدول الحفل الأصلي، دون تخمين.</p>
+<div class="timeline" id="timeline"><div class="pearl" id="pearl"></div>
+<div class="event">استقبال الضيوف</div><div class="event">زفة العروسين</div><div class="event">تقديم الضيافة</div><div class="event">ختام الحفل</div></div>
+<p class="small">الوقت العام للحفل: من 6:00 إلى 9:30 مساءً.</p></div></section>
+<section><div class="inner"><div class="eyebrow">Kindly note</div><h2>ملاحظات مهمة</h2>
+<div class="note">نوماً هنيئاً لأطفالكم 🤍</div>
+<div class="note">سيتم قفل جميع الهواتف دون استثناء، حفاظاً على خصوصية العروسين.</div></div></section>
+<section><div class="inner panel"><div class="eyebrow">Until we meet</div><h2>باقي على فرحتنا</h2><div class="count" id="countdown"></div>
+<div style="font-size:4rem;color:var(--gold);margin:20px">♧</div><p>8 يناير 2027 · من 6:00 إلى 9:30 مساءً</p></div></section>
+<section><div class="inner panel"><div class="eyebrow">RSVP</div><h2>تأكيد الحضور</h2><form id="rsvp">
+<label>الاسم الكامل</label><input required name="name" placeholder="اسم المدعو">
+<label>الرد</label><select name="reply"><option value="قبول">يسعدني الحضور</option><option value="اعتذار">أعتذر عن الحضور</option></select>
+<label>عدد المرافقين</label><input name="guests" type="number" min="0" max="20" value="0">
+<label>رسالة تهنئة (اختياري)</label><textarea name="message" rows="3" placeholder="اكتبوا تهنئتكم للعروسين"></textarea>
+<button class="btn" type="submit">إرسال الرد</button><p id="formMsg" class="small"></p></form>
+<button class="btn" id="share">مشاركة الدعوة</button></div></section>
+</main>
+<footer><div class="endphoto" id="photoSlot">مكان الصورة الأصلية الختامية<br>تُدرج كما هي دون تعديل</div><div class="eyebrow">VELours</div><h2>الحمد لله</h2><p class="small">براءة &amp; عبد الحميد · 08.01.2027</p>
+<div><label class="small" for="music">إضافة موسيقى اختيارية لاحقاً</label><input id="music" type="file" accept="audio/*" style="max-width:300px"><audio id="audio" controls class="hidden"></audio><p id="musicStatus"></p></div>
+</footer>
+<script>
+const openBtn=document.getElementById('openInvite'), main=document.getElementById('invite');
+openBtn.addEventListener('click',()=>{main.classList.remove('hidden');document.getElementById('invite').scrollIntoView({behavior:'smooth'});});
+const cal=document.getElementById('calendar');
+['ح','ن','ث','ر','خ','ج','س'].forEach(x=>{let e=document.createElement('span');e.className='day';e.textContent=x;cal.append(e)});
+for(let i=1;i<=31;i++){let e=document.createElement('span');e.textContent=i;if(i===8)e.className='marked';cal.append(e)}
+function tick(){let target=new Date('2027-01-08T18:00:00');let d=target-new Date();let vals=d>0?[Math.floor(d/86400000),Math.floor(d/3600000)%24,Math.floor(d/60000)%60,Math.floor(d/1000)%60]:[0,0,0,0];let labels=['يوم','ساعة','دقيقة','ثانية'];document.getElementById('countdown').innerHTML=vals.map((v,i)=>`<div><b>${v}</b>${labels[i]}</div>`).join('')}
+tick();setInterval(tick,1000);
+const pearl=document.getElementById('pearl'), timeline=document.getElementById('timeline');
+function movePearl(){let r=timeline.getBoundingClientRect();let progress=Math.max(0,Math.min(1,(innerHeight-r.top)/(r.height+innerHeight)));pearl.style.top=(progress*(r.height-22))+'px'}
+addEventListener('scroll',movePearl,{passive:true});movePearl();
+document.getElementById('rsvp').addEventListener('submit',e=>{e.preventDefault();let data=Object.fromEntries(new FormData(e.target));let list=JSON.parse(localStorage.getItem('velours_rsvp_demo')||'[]');list.push({...data,submittedAt:new Date().toISOString()});localStorage.setItem('velours_rsvp_demo',JSON.stringify(list));document.getElementById('formMsg').textContent='تم حفظ الرد على هذا الجهاز في هذه النسخة التجريبية.';e.target.reset()});
+document.getElementById('share').addEventListener('click',async()=>{let data={title:'دعوة زفاف براءة وعبد الحميد',text:'يسعدنا دعوتكم لزفاف براءة وعبد الحميد يوم 8 يناير 2027 من 6:00 إلى 9:30 مساءً في صالة تشيلو بلاس، عسالي.',url:location.href};if(navigator.share){try{await navigator.share(data)}catch(e){}}else{await navigator.clipboard.writeText(data.text);alert('تم نسخ نص الدعوة')}});
+document.getElementById('music').addEventListener('change',e=>{let f=e.target.files[0];if(f){let a=document.getElementById('audio');a.src=URL.createObjectURL(f);a.classList.remove('hidden');document.getElementById('musicStatus').textContent='الموسيقى جاهزة للتشغيل يدوياً.'}});
+</script></body></html>
